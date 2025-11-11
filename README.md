@@ -225,7 +225,6 @@ backend/.env
 
 ## ⚖️ `LICENSE` (MIT License)
 
-`C:\Users\Akash\Desktop\chatbot\fraudguard_demo\LICENSE`
 
 ```text
 MIT License
@@ -249,7 +248,7 @@ to do so, subject to the following conditions:
 Open Anaconda Prompt or PowerShell:
 
 ```bash
-cd C:\Users\Akash\Desktop\chatbot\fraudguard_demo
+
 
 git init
 git add .
