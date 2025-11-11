@@ -1,0 +1,5 @@
+body { font-family: system-ui, sans-serif; margin: 2rem; max-width: 840px; }
+form { display: grid; grid-template-columns: repeat(2, minmax(220px, 1fr)); gap: 12px; margin-bottom: 1rem; }
+input, button { padding: 10px; border: 1px solid #ddd; border-radius: 8px; }
+button { cursor: pointer; }
+pre { background: #0f172a; color: #e2e8f0; padding: 16px; border-radius: 8px; overflow: auto; }
